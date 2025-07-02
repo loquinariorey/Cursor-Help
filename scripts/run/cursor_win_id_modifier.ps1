@@ -644,7 +644,7 @@ function Modify-MachineCodeConfig {
                 Write-Host "   🔹 sqmId: $SQM_ID"
                 Write-Host ""
                 Write-Host "$GREEN💾 [备份]$NC 原配置已备份至: $backupName"
-                Write-Host "$BLUE🔒 [安全]$NC 建议重启Cursor以确保配置生效"
+                Write-Host "$BLUE 🔒 [安全]$NC 建议重启Cursor以确保配置生效"
                 return $true
             } else {
                 Write-Host "$RED❌ [失败]$NC 第 $retryCount 次尝试验证失败"
@@ -699,7 +699,7 @@ function Modify-MachineCodeConfig {
 
 }
 
-# 🚀 启动Cursor生成配置文件
+#  启动Cursor生成配置文件
 function Start-CursorToGenerateConfig {
     Write-Host "$BLUE🚀 [启动]$NC 正在尝试启动Cursor生成配置文件..."
 
